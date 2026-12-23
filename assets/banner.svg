@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Awesome Enterprise Cybersecurity Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060913" />
+      <stop offset="50%" stop-color="#0d1628" />
+      <stop offset="100%" stop-color="#111d35" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="260" rx="16" fill="url(#bgGrad)" />
+  <rect width="900" height="260" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic / Animated Background Elements (kept behind text) -->
+  <g opacity="0.9">
+    <circle cx="150" cy="70" r="140" fill="url(#orb1)">
+      <animate attributeName="cx" values="150;190;150" dur="9s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="70;95;70" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="760" cy="190" r="150" fill="url(#orb2)">
+      <animate attributeName="cx" values="760;720;760" dur="11s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="190;160;190" dur="11s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Subtle animated scanline -->
+    <line x1="0" y1="0" x2="900" y2="0" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="2">
+      <animate attributeName="y1" values="0;260;0" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="y2" values="0;260;0" dur="8s" repeatCount="indefinite" />
+    </line>
+
+    <!-- Decorative pulsing shield nodes on right -->
+    <g transform="translate(760, 130)" opacity="0.22">
+      <path d="M0,-55 L48,-35 L48,10 C48,40 24,60 0,70 C-24,60 -48,40 -48,10 L-48,-35 Z"
+            fill="none" stroke="url(#accentGrad)" stroke-width="2.5" />
+      <circle cx="0" cy="5" r="10" fill="#38bdf8">
+        <animate attributeName="r" values="8;13;8" dur="3s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.9;0.35;0.9" dur="3s" repeatCount="indefinite" />
+      </circle>
+    </g>
+  </g>
+
+  <!-- Border -->
+  <rect x="1" y="1" width="898" height="258" rx="15" fill="none" stroke="url(#accentGrad)" stroke-opacity="0.35" stroke-width="1.5" />
+
+  <!-- Foreground Title & Subtitle (always on top) -->
+  <g transform="translate(56, 98)">
+    <text x="0" y="0" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif"
+          font-size="36" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Enterprise Cybersecurity
+    </text>
+    <rect x="0" y="16" width="140" height="4" rx="2" fill="url(#accentGrad)" />
+    <text x="0" y="50" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif"
+          font-size="16" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for XDR, SIEM, ZTNA, IAM, EDR &amp; SOAR
+    </text>
+    <text x="0" y="82" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif"
+          font-size="13" font-weight="600" fill="#38bdf8" letter-spacing="0.5">
+      ENTERPRISE SECURITY  •  ZERO TRUST  •  THREAT DETECTION  •  OPEN SOURCE
+    </text>
+  </g>
+</svg>
